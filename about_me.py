@@ -1,0 +1,5 @@
+print("My name is Jo'shqinbek")
+print('I am 18 years old')
+print('I study in AL-KHWARIZMI university')
+print('I am big fan of football')
+print('I am very easy-going person in daily life')
